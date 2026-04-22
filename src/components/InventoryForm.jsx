@@ -7,7 +7,7 @@ export default function InventoryForm() {
   const [qty, setQty] = useState("");
   const dispatch = useDispatch();
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e) => { 
     e.preventDefault();
 
     if (!name || !qty) return;
@@ -17,7 +17,7 @@ export default function InventoryForm() {
         id: Date.now(),
         name,
         qty: Number(qty),
-      })
+      }),
     );
 
     setName("");
